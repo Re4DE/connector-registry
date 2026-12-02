@@ -41,7 +41,7 @@ export class RegisterConnectorDto {
     description: 'Dataspace protocol endpoint of the connector',
   })
   @IsNotEmpty()
-  @IsUrl()
+  @IsUrl({ require_tld: false })
   public readonly url: string;
 
   @ApiProperty({
