@@ -22,7 +22,7 @@ RUN npm ci
 RUN npm run build
 USER node
 
-FROM node:26.14.1-alpine
+FROM node:26.14.0-alpine
 
 WORKDIR /usr/src/app
 ENV NODE_ENV=production
