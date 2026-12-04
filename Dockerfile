@@ -12,7 +12,7 @@
 #
 #
 
-FROM node:26.12.1-alpine AS builder
+FROM node:26.14.0-alpine AS builder
 
 WORKDIR /usr/src/app
 
@@ -22,7 +22,7 @@ RUN npm ci
 RUN npm run build
 USER node
 
-FROM node:26.12.1-alpine
+FROM node:26.14.1-alpine
 
 WORKDIR /usr/src/app
 ENV NODE_ENV=production
